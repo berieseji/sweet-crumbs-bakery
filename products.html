@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Menu | Sweet Crumbs Bakery</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .menu-container {
+            padding: 35px 5%;
+            text-align: center;
+        }
+
+        .menu-title {
+            color: #bd79a0;
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .menu-subtitle {
+            color: #927d9c;
+            margin-bottom: 35px;
+        }
+
+        .menu-category {
+            margin: 45px 0;
+        }
+
+        .menu-category h2 {
+            display: inline-block;
+            background: #f8dce9;
+            color: #ad668c;
+            padding: 12px 30px;
+            border-radius: 30px;
+            margin-bottom: 30px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: #fff5fa;
+            padding: 22px 15px;
+            border: 2px dashed #edbfd5;
+            border-radius: 28px;
+            position: relative;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(190, 130, 160, 0.12);
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+        }
+
+        /* CIRCLE AND HEART PHOTO SHAPES */
+
+        .product-card img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            margin: 0 auto 18px;
+            display: block;
+            border: 6px solid #f5d5e5;
+        }
+
+        .product-card:nth-child(odd) img {
+            border-radius: 50%;
+        }
+
+        .product-card:nth-child(even) img {
+            border-radius: 50% 50% 45% 45%;
+            clip-path: polygon(
+                50% 95%,
+                10% 58%,
+                0% 35%,
+                5% 15%,
+                22% 5%,
+                38% 10%,
+                50% 25%,
+                62% 10%,
+                78% 5%,
+                95% 15%,
+                100% 35%,
+                90% 58%
+            );
+        }
+
+        .product-card:nth-child(2) {
+            background: #f2f4ff;
+            border-color: #cbd3f0;
+        }
+
+        .product-card:nth-child(3) {
+            background: #fff9e9;
+            border-color: #efdfb0;
+        }
+
+        .product-card h3 {
+            color: #b76f96;
+            margin: 10px 0;
+        }
+
+        .product-card p {
+            color: #796b7c;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .product-card strong {
+            display: inline-block;
+            background: #f7dce9;
+            color: #a4537d;
+            padding: 9px 20px;
+            border-radius: 25px;
+            margin-top: 12px;
+        }
+
+        .product-card::after {
+            content: "♡";
+            position: absolute;
+            top: 10px;
+            right: 17px;
+            color: #e69abb;
+            font-size: 27px;
+        }
+
+        @media (max-width: 750px) {
+            .product-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 480px) {
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Sweet Crumbs Bakery ♡</h1>
+    <p>A little sweetness in every bite!</p>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">Our Story</a>
+        <a href="products.html">Menu</a>
+    </nav>
+</header>
+
+<main class="menu-container">
+
+    <h1 class="menu-title">Our Sweet Menu ♡</h1>
+    <p class="menu-subtitle">
+        A little treat for every sweet tooth!
+    </p>
+
+    <!-- COOKIES -->
+
+    <section class="menu-category" id="cookies">
+
+        <h2>♡ Cookies ♡</h2>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600&auto=format&fit=crop&q=80" alt="Chocolate chip cookies">
+                <h3>Chocolate Chip Cookies</h3>
+                <p>Soft cookies filled with delicious chocolate chips.</p>
+                <strong>AED 8</strong>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&auto=format&fit=crop&q=80" alt="Double chocolate cookies">
+                <h3>Double Chocolate Cookies</h3>
+                <p>Rich chocolate cookies for chocolate lovers.</p>
+                <strong>AED 10</strong>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1604413191066-4dd20bedf486?w=600&auto=format&fit=crop&q=80" alt="Brownie cookies">
+                <h3>Brownie Cookies</h3>
+                <p>Chewy chocolate cookies with a brownie-like texture.</p>
+                <strong>AED 10</strong>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600&auto=format&fit=crop&q=80" alt="Strawberry cookies">
+                <h3>Strawberry Cookies</h3>
+                <p>Sweet and fruity cookies with strawberry flavor.</p>
+                <strong>AED 9</strong>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MILKSHAKES -->
+
+    <section class="menu-category" id="milkshakes">
+
+        <h2>♡ Milkshakes ♡</h2>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&auto=format&fit=crop&q=80" alt="Strawberry milkshake">
+                <h3>Strawberry Milkshake</h3>
+                <p>A creamy milkshake with sweet strawberry flavor.</p>
+                <strong>AED 15</strong>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1577805947697-89e18249d767?w=600&auto=format&fit=crop&q=80" alt="Chocolate milkshake">
+                <h3>Chocolate Milkshake</h3>
+                <p>A smooth and rich chocolate drink.</p>
+                <strong>AED 15</strong>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=600&auto=format&fit=crop&q=80" alt="Vanilla milkshake">
+                <h3>Vanilla Milkshake</h3>
+                <p>A classic creamy milkshake with vanilla flavor.</p>
+                <strong>AED 14</strong>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CAKES -->
+
+    <section class="menu-category" id="cakes">
+
+        <h2>♡ Cakes ♡</h2>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&auto=format&fit=crop&q=80" alt="Chocolate fudge cake">
+                <h3>Chocolate Fudge Cake</h3>
+                <p>A rich chocolate cake with smooth fudge frosting.</p>
+                <strong>AED 25</strong>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&auto=format&fit=crop&q=80" alt="Strawberry shortcake">
+                <h3>Strawberry Shortcake</h3>
+                <p>A soft cake layered with cream and strawberries.</p>
+                <strong>AED 28</strong>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=600&auto=format&fit=crop&q=80" alt="Berry cream cake">
+                <h3>Berry Cream Cake</h3>
+                <p>A light cake topped with cream and fresh berries.</p>
+                <strong>AED 28</strong>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>♡ Thank you for visiting Sweet Crumbs Bakery! ♡</p>
+</footer>
+
+</body>
+</html>
